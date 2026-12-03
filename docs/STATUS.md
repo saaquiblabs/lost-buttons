@@ -17,6 +17,10 @@
   reporting on; repo topics set. Site PR najmushsaaquib/saaquiblabs#87 updated, **[HUMAN] merge it**.
 - Next project: claude-code-voice, something similar and better (native app). Reuse what 0.4.x
   taught (below) and its notifier ADR 0003.
+- **Releasing (since 2026-12-03):** tag, `gh release create vX.Y.Z`, then in the tap
+  `Tools/release-source.sh lost-buttons X.Y.Z`. It uploads the tag's source tarball to the release
+  and points the formula's `url`/`sha256` at it, so GitHub counts each install and upgrade. Don't edit
+  them by hand.
 - **0.4.4 released** (menu: icon, live status, r, Fix permissions, Show the app in Finder).
 - **0.4.0 released** (tag + `saaquiblabs/tap` formula) and running on the owner's Mac via
   `brew services`. Runs as `Lost Buttons.app` (name + icon). `lost-buttons` alone opens a terminal menu
